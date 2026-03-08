@@ -1,0 +1,5 @@
+matplotlib
+flask
+flask-cors
+requests
+beautifulsoup4
